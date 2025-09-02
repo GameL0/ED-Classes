@@ -1,0 +1,27 @@
+/*
+    1 - Preciso criar um struct para armezenar os seguintes dados dos estudantes de ED:
+    nome, nota na disciplina, *trancamento na matéria, *quantidade de faltas.
+
+    1.1 - Posso criar uma código para indentificar o estudantes matrículados mais facilmente.
+    1.2 - O Programa tem q ter as opções de inserir, remover e informar se um dado aluno está matriculado.
+    1.3 - Tipos de informações que darei ao usuário:
+            - Quantos alunos com **** nome existem na turma.
+            - Qual a taxa de aprovação da turma.
+            - Quantos alunos **** foram aprovados na turma.
+            - Quantos alunos **** foram reprovados na turma.
+            - Nota de **** aluno.
+            -   
+
+    2 - Preciso pedir para o usuário colocar seu nome e preciso verificar se o nome digitado por ele
+    é permitido de acordo com as regras de nome do sistema.
+
+    3 - Preciso analisar se o usuário solicitou o trancamento na matéria, quantas faltas ele teve no semestre e
+    verificar suas notas para ver se ele foi aprovado ou não.
+
+    4 - Considerar que disciplina tem no máximo 40 alunos.
+
+    5 - Retornar quantos alunos **** foram reprovados, quantos alunos com nome **** existem na turma e qual a taxa
+    de aprovação da turma.
+
+    6 - Imprimir uma matriz com os nomes dos alunos, matrícula, nota e no final a taxa de aprovação da turma.
+*/

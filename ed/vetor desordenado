@@ -1,0 +1,94 @@
+#include<stdio.h>
+#include<conio.h>
+
+  int num[5];
+  int tam = 0;
+
+void inserir(){
+  if ((tam >= 0) && (tam < 5)){
+    printf("forneça um número inteiro: \n");
+    scanf("%d", &num[tam]);      
+    tam = tam + 1;
+  } 
+  else printf("vetor cheio!");
+}
+
+int posicao(int n){
+int i=0;
+int j=-1;
+  while(i < tam){
+    if (n == num[i]){
+      j = i; 
+      i = tam + 1;
+    }
+    else i = i + 1;
+  }
+  if (j != -1){
+    return j;
+  } 
+  else return -1;
+}
+
+void remover(){
+int i,j,n;
+  printf("forneça um número inteiro a ser removido: \n");
+  scanf("%d", &n);      
+  i = posicao(n);
+  if (i != -1){
+      for(j = i; j < tam; j++){
+        num[j] = num[j+1];
+      }
+      tam = tam - 1;
+    printf("elemento %d removida da posição %d!\n", n,i);
+  } 
+  else printf("elemento %d não removida!\n", n);
+}
+
+void mostrar(){
+int i;
+  printf("\n\n ****** valores ******\n");
+  for(i = 0; i < tam; i++){
+    printf("elemento[%d]=%d \n",i,num[i]);
+  } 
+}
+
+int main(void)
+{ int n,p;
+  int op=0;    
+
+  while(op != 5){
+      printf("\n\n********* Menu ********* \n");
+      printf("1 - inserir \n");
+      printf("2 - remover \n");
+      printf("3 - posição \n");
+      printf("4 - mostrar \n");
+      printf("5 - Sair \n");
+      printf("************************ \n");
+      printf("forneça uma opção: \n");
+      scanf("%d",&op);      
+      switch (op){
+        case 1: inserir();            
+                break;
+        case 2: remover();
+                break;
+        case 3: printf("forneça um número inteiro a ser procurado: \n");
+                scanf("%d", &n);      
+                p = posicao(n);
+                if (p != -1){
+                  printf("elemento %d esta na posição %d!\n", n,p);
+                } 
+                else printf("elemento %d não foi encontrado!\n", n);
+                break;
+        case 4: mostrar();
+                break;
+        case 5: printf("Tchau!");
+                break;
+        default: printf("opção invalida, tente de novo!");
+                 break;
+      }
+}
+    
+  getch();
+  return 0;
+}
+
